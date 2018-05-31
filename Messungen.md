@@ -1,10 +1,10 @@
 | Messungen  |  Details | Obacht  |Verbesserungen möglich?   |
 |---|---|---|---|
-| Klirrfaktor/THD  |über alle Frequenzen   | Klirrfaktor von Frequenzgenerator beachten  |   |
-| Frequenzgang  |Linearität   |   |   |
+| Klirrfaktor/THD  |über alle Frequenzen, verschiedene Eingangsspannungen, verschiedene Temperaturen   | Klirrfaktor von Frequenzgenerator beachten  |   |
+| Amplitudenfrequenzgang  |Linearität, von 16Hz bis 20kHz   |   |   |
 |  SNR |   |   |   | 
 | Ein- und Ausgangswiderstand  |   |   |   |   |
-|Leistungsaufnahme   |  verschiedene Eingangsspannungen |  Laufen die Amps bei anderer Spannung? |   |   |
+|Leistungsaufnahme   |  verschiedene Eingangsspannungen, bei Start und Betriebstemperatur |  Laufen die Amps bei anderer Spannung? |   |   |
 |  Ausgangsleistung |   4 und 8 Ohm|   |   |   |
 | Galvanische Trennung  |Sinnvolle Messung? DC müsste verschwinden   |   |   |   |
 |  Signallaufzeit |  Impulsantwort? Hard wired|   |   |   |
