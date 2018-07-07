@@ -9,6 +9,7 @@
 | Galvanische Trennung  |Sinnvolle Messung? DC müsste verschwinden   |   |   |   |
 |  Signallaufzeit |  Impulsantwort? Hard wired|   |   |   |
 | Clock  |vor/nach Buffer, an Eingängen|   |   |   |
+| Thermische Messungen  |Wärmebildkamera    |   |   |
 
 			
 			
