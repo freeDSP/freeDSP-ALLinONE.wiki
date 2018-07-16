@@ -10,6 +10,7 @@
 |  Signallaufzeit |  Impulsantwort? Hard wired|   |   |   |
 | Clock  |vor/nach Buffer, an Eingängen|   |   |   |
 | Thermische Messungen  |Wärmebildkamera    |   |   |
+| 3,3V  |bei verschiedenen Eingangsspannungen   |   |   |
 
 			
 			
