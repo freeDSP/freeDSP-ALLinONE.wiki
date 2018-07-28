@@ -6,7 +6,7 @@
 | Ein- und Ausgangswiderstand  |   |   |   |   |
 |Leistungsaufnahme   |  verschiedene Eingangsspannungen, bei Start und Betriebstemperatur |  Laufen die Amps bei anderer Spannung? |   |   |
 |  Ausgangsleistung |   4 und 8 Ohm|   |   |   |
-| Galvanische Trennung  |Sinnvolle Messung? DC müsste verschwinden   |   |   |   |
+| Inputjumper |   |   |   |   |
 |  Signallaufzeit |  Impulsantwort? Hard wired|   |   |   |
 | Clock  |vor/nach Buffer, an Eingängen|   |   |   |
 | Thermische Messungen  |Wärmebildkamera    |   |   |
