@@ -14,10 +14,12 @@
 
 |getestet| Datum | Ergebnis |Methode|
 |---|---|---|---|
-|TAS out1|27.7.18 |geht |Funktionstest |
-|TAS out2|27.7.18 |geht |	Funktionstest |		
-|Analog out|30.7.18 | geht|	Funktionstest |	
-|I2C|26.7.18 | geht|	Funktionstest |	
+|I2C|26.7.18 | geht|Funktionstest |	
+|TAS Out1|27.7.18 |geht |Funktionstest |
+|TAS Out2|27.7.18 |geht |Funktionstest |
+|Analog In 1-2|27.7.18 | geht|Funktionstest |			
+|Analog Out 1-4|30.7.18 | geht|	Funktionstest |	
+
 
 			
 
