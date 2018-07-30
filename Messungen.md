@@ -19,9 +19,10 @@
 |TAS Out2|27.7.18 |geht |Funktionstest |
 |Analog In 1-2|27.7.18 | geht|Funktionstest |			
 |Analog Out 1-4|30.7.18 | geht|	Funktionstest |	
-|S/PDIF in TOSLINK|30.7.18 | geht|Funktionstest, über Laptop Franz |	
-|S/PDIF out TOSLINK|30.7.18 | geht|Funktionstest, out in in |	
-
+|S/PDIF In TOSLINK|30.7.18 | geht|Funktionstest, über Laptop Franz |	
+|S/PDIF Out TOSLINK|30.7.18 | geht|Funktionstest, out in in |	
+|S/PDIF In RCA| |||	
+|S/PDIF Out RCA| |||	
 
 			
 
