@@ -12,6 +12,12 @@
 | Thermische Messungen  |Wärmebildkamera    |   |   |
 | 3,3V  |bei verschiedenen Eingangsspannungen   |   |   |
 
-			
+|getestet| Datum | Ergebnis |Methode|
+|---|---|---|---|
+|TAS out1|27.7.18 |geht |Funktionstest |
+|TAS out2|27.7.18 |geht |	Funktionstest |		
+|Analog out|30.7.18 | geht|	Funktionstest |	
+|I2C|26.7.18 | geht|	Funktionstest |	
+
 			
 
