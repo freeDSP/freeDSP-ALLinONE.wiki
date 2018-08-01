@@ -6,4 +6,4 @@ Der Ausgangswiderstand des zu messenden Objekts (DUT) wird durch die Messung der
 
 ![f1]
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=U_{out}=U\cdot\frac{R_{L}}{R_{L}-R_{i}}
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=U_{out}=U\cdot\frac{R_{L}}{R_{L}+R_{i}}
