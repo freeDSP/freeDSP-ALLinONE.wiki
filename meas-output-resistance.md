@@ -6,4 +6,4 @@ Der Ausgangswiderstand des zu messenden Objekts (DUT) wird durch die Messung der
 
 ![f1]
 
-[f1]: http://mathurl.com/ydcv5k8q
+[f1]: http://mathurl.com/ydcv5k8q.png
