@@ -37,9 +37,3 @@
 | Amplitudenfrequnezgang | Franz |  | <ul><li>[ ] vorbereitet</li><li>[ ] gemessen</li><li>[ ] dokumentiert</li></ul> |
 | SNR | Franz |  | <ul><li>[ ] vorbereitet</li><li>[ ] gemessen</li><li>[ ] dokumentiert</li></ul> |
 | Impulsantwort | Michael |  | <ul><li>[ ] vorbereitet</li><li>[ ] gemessen</li><li>[ ] dokumentiert</li></ul> |
-
-### Ausgangswiderstand
-
-![Rechnung Ausgangswiderstand](latex/cal1-messung-ausgangswiderstand.png)
-
-![Messung Ausgangswiderstand](draw-io/messung-ausgangswiderstand.png)
