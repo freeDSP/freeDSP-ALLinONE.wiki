@@ -25,6 +25,19 @@
 |S/PDIF Out RCA|31.7.18 |:heavy_check_mark:|Funktionstest, Loop, Soundkarte|
 
 ## Messungen
+| Messung                                               | Verantwortlich | Datum  | Vorbereitung                                        |
+|-------------------------------------------------------|----------------|--------|-----------------------------------------------------|
+| Eingangswiderstand                                    | Franz          | 02.08. | - [x] vorbereitet - [x] gemessen - [ ] dokumentiert |
+| Ausgangswiderstand                                    | Michael        |        | - [ ] vorbereitet                                   |
+| Inputjumper                                           | Franz          | 02.08. | - [ ] vorbereitet                                   |
+| Clock                                                 | Franz          | 31.07. | - [x] vorbereitet - [x] gemessen - [ ] dokumentiert |
+| Ausgangsleistung Leistungsaufnahme Thermische Messung | Michael        |        | - [ ] vorbereitet                                   |
+| Versorgungsspannung 3V3                               | Franz          | 31.07. | - [x] vorbereitet - [x] gemessen - [ ] dokumentiert |
+| Klirrfaktor/THD/?                                     | Michael        |        | - [ ] vorbereitet                                   |
+| Amplitudenfrequnezgang                                | Franz          |        | - [ ] vorbereitet                                   |
+| SNR                                                   | Franz          |        | - [ ] vorbereitet                                   |
+| Impulsantwort                                         | Michael        |        | - [ ] vorbereitet                                   |
+
 
 ### Ausgangswiderstand
 
