@@ -25,18 +25,18 @@
 |S/PDIF Out RCA|31.7.18 |:heavy_check_mark:|Funktionstest, Loop, Soundkarte|
 
 ## Messungen
-| Messung | Verantwortlich | Datum | Vorbereitung |
+| Messung | Verantwortlich | Datum | Status |
 |-------------------------------------------------------|----------------|--------|-----------------------------------------------------|
 | Eingangswiderstand | Franz | 02.08. | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[ ] dokumentiert</li></ul> |
-| Ausgangswiderstand | Michael |  | <ul><li>[ ] vorbereitet</li></ul> |
-| Inputjumper | Franz | 02.08. | <ul><li>[ ] vorbereitet</li></ul> |
+| Ausgangswiderstand | Michael |  | <ul><li>[ ] vorbereitet</li><li>[ ] gemessen</li><li>[ ] dokumentiert</li></ul> |
+| Inputjumper | Franz | 02.08. | <ul><li>[ ] vorbereitet</li><li>[ ] gemessen</li><li>[ ] dokumentiert</li></ul> |
 | Clock | Franz | 31.07. | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[ ] dokumentiert</li></ul> |
-| Ausgangsleistung Leistungsaufnahme Thermische Messung | Michael |  | <ul><li>[ ] vorbereitet</li></ul> |
+| Ausgangsleistung Leistungsaufnahme Thermische Messung | Michael |  | <ul><li>[ ] vorbereitet</li><li>[ ] gemessen</li><li>[ ] dokumentiert</li></ul> |
 | Versorgungsspannung 3V3 | Franz | 31.07. | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[ ] dokumentiert</li></ul> |
-| Klirrfaktor/THD/? | Michael |  | <ul><li>[ ] vorbereitet</li></ul> |
-| Amplitudenfrequnezgang | Franz |  | <ul><li>[ ] vorbereitet</li></ul> |
-| SNR | Franz |  | <ul><li>[ ] vorbereitet</li></ul> |
-| Impulsantwort | Michael |  | <ul><li>[ ] vorbereitet</ul></li> |
+| Klirrfaktor/THD/? | Michael |  | <ul><li>[ ] vorbereitet</li><li>[ ] gemessen</li><li>[ ] dokumentiert</li></ul> |
+| Amplitudenfrequnezgang | Franz |  | <ul><li>[ ] vorbereitet</li><li>[ ] gemessen</li><li>[ ] dokumentiert</li></ul> |
+| SNR | Franz |  | <ul><li>[ ] vorbereitet</li><li>[ ] gemessen</li><li>[ ] dokumentiert</li></ul> |
+| Impulsantwort | Michael |  | <ul><li>[ ] vorbereitet</li><li>[ ] gemessen</li><li>[ ] dokumentiert</li></ul> |
 
 ### Ausgangswiderstand
 
