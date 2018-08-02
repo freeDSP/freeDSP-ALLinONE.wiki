@@ -1,4 +1,4 @@
-![wfgwf](C:\Users\Franz Kaiser\Dropbox\0Studium\Dateien\6. Semester\freeDSP\Messungen\3,3V\DC ohne Ripple)| Messungen  |  Details | Obacht  |Verbesserungen möglich?   |
+| Messungen  |  Details | Obacht  |Verbesserungen möglich?   |
 |---|---|---|---|
 | Klirrfaktor/THD  |über alle Frequenzen, verschiedene Eingangsspannungen, verschiedene Temperaturen   | Klirrfaktor von Frequenzgenerator beachten  |   |
 | Amplitudenfrequenzgang  |Linearität, von 16Hz bis 20kHz   |   |   |
