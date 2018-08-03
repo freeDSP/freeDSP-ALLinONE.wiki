@@ -1,4 +1,4 @@
-Welcome to the freeDSP-CLASSIC-AiO wiki!
+Welcome to the freeDSP AiO Wiki!
 
 [Ablaufplan](Ablaufplan)
 
