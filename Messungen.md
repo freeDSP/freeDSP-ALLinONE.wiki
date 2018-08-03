@@ -28,12 +28,12 @@
 | Messung | Verantwortlich | Datum | Status |
 |-------------------------------------------------------|----------------|--------|-----------------------------------------------------|
 | Eingangswiderstand | Franz | 02.08. | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[ ] dokumentiert</li></ul> |
-| [Ausgangswiderstand](Ausgangswiderstand) | Michael |  | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[ ] dokumentiert</li></ul> |
-| [Inputjumper](Inputjumper) | Franz | 02.08. | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[ ] dokumentiert</li></ul> |
-| [Clock](Clock) | Franz | 31.07. | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[ ] dokumentiert</li></ul> |
-| Ausgangsleistung Leistungsaufnahme Thermische Messung | Michael |  | <ul><li>[ ] vorbereitet</li><li>[ ] gemessen</li><li>[ ] dokumentiert</li></ul> |
-| [3V3](3V3) | Franz | 31.07. | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[x] dokumentiert</li></ul> |
-| Klirrfaktor/THD/? | Michael |  | <ul><li>[ ] vorbereitet</li><li>[ ] gemessen</li><li>[ ] dokumentiert</li></ul> |
-| [Amplitudenfrequenzgang](Amplitudenfrequenzgang) | Franz |  | <ul><li>[ ] vorbereitet</li><li>[ ] gemessen</li><li>[ ] dokumentiert</li></ul> |
-| [SNR](SNR) | Franz |  | <ul><li>[ ] vorbereitet</li><li>[ ] gemessen</li><li>[ ] dokumentiert</li></ul> |
-| Impulsantwort | Michael |  | <ul><li>[ ] vorbereitet</li><li>[ ] gemessen</li><li>[ ] dokumentiert</li></ul> |
+| [Ausgangswiderstand](Messungen/Ausgangswiderstand) | Michael |  | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[ ] dokumentiert</li></ul> |
+| [Inputjumper](Messungen/Inputjumper) | Franz | 02.08. | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[ ] dokumentiert</li></ul> |
+| [Clock](Messungen/Clock) | Franz | 31.07. | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[ ] dokumentiert</li></ul> |
+| [Ausgangsleistung Leistungsaufnahme Thermische Messung](Messungen/Leistungsmessung) | Michael |  | <ul><li>[ ] vorbereitet</li><li>[ ] gemessen</li><li>[ ] dokumentiert</li></ul> |
+| [3V3](Messungen/3V3) | Franz | 31.07. | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[x] dokumentiert</li></ul> |
+| [Klirrfaktor/THD/?](Messungen/Distortion) | Michael |  | <ul><li>[ ] vorbereitet</li><li>[ ] gemessen</li><li>[ ] dokumentiert</li></ul> |
+| [Amplitudenfrequenzgang](Messungen/Amplitudenfrequenzgang) | Franz |  | <ul><li>[ ] vorbereitet</li><li>[ ] gemessen</li><li>[ ] dokumentiert</li></ul> |
+| [SNR](Messungen/SNR) | Franz |  | <ul><li>[ ] vorbereitet</li><li>[ ] gemessen</li><li>[ ] dokumentiert</li></ul> |
+| [Impulsantwort](Messungen/Impulseresponse) | Michael |  | <ul><li>[ ] vorbereitet</li><li>[ ] gemessen</li><li>[ ] dokumentiert</li></ul> |
