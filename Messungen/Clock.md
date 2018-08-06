@@ -1,1 +1,8 @@
-.
+# Masterclock
+In the freeDSP AiO we used an _Abracon_ [ASV-24.576MHZ-E-T](https://www.mouser.de/datasheet/2/3/ASV-24925.pdf) clock oscillator with a frequency of 24,576MHz. To distribute the clock to all ICs, we used an _IDT_ [2309NZ](https://www.mouser.de/datasheet/2/464/IDT_2309NZ-1H_DST_20120202-881192.pdf) clock buffer, that features 9 outputs.
+
+The oscillator provides a rectangular clock signal.
+
+
+Müsste Rechteck (annährend) sein, da aber Tastköpfe nicht geeignet sind, ist die Signalform stark verzerrt
+Clock sieht nach Buffer und an allen Empfängern genauso aus, also keine Probleme mit übersprechen oder sonstigem
