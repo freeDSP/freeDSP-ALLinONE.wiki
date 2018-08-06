@@ -3,7 +3,7 @@ In the freeDSP AiO we used an _Abracon_ [ASV-24.576MHZ-E-T](https://www.mouser.d
 
 The oscillator provides a rectangular clock signal.
 
-<img src="pic/clock/mclk-p22.png" alt="MCLK P22" width="80%"/>
+<img src="../pic/clock/mclk-p22.png" alt="MCLK P22" width="80%"/>
 
 Müsste Rechteck (annährend) sein, da aber Tastköpfe nicht geeignet sind, ist die Signalform stark verzerrt
 Clock sieht nach Buffer und an allen Empfängern genauso aus, also keine Probleme mit übersprechen oder sonstigem
