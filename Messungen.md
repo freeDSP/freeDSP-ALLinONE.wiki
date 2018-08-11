@@ -31,9 +31,9 @@
 | [Ausgangswiderstand](Ausgangswiderstand) | Michael |  | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[ ] dokumentiert</li></ul> |
 | [Inputjumper](Inputjumper) | Franz | 02.08. | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[ ] dokumentiert</li></ul> |
 | [Clock](Clock) | Franz | 31.07. | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[ ] dokumentiert</li></ul> |
-| [Ausgangsleistung Leistungsaufnahme Thermische Messung](Leistungsmessung) | Michael |  | <ul><li>[ ] vorbereitet</li><li>[ ] gemessen</li><li>[ ] dokumentiert</li></ul> |
+| [Ausgangsleistung Leistungsaufnahme Thermische Messung](Leistungsmessung) | Michael |  | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[ ] dokumentiert</li></ul> |
 | [3V3](3V3) | Franz | 31.07. | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[x] dokumentiert</li></ul> |
 | [Klirrfaktor/THD/?](Distortion) | Michael |  | <ul><li>[ ] vorbereitet</li><li>[ ] gemessen</li><li>[ ] dokumentiert</li></ul> |
-| [Amplitudenfrequenzgang](Amplitudenfrequenzgang) | Franz |  | <ul><li>[ ] vorbereitet</li><li>[ ] gemessen</li><li>[ ] dokumentiert</li></ul> |
+| [Amplitudenfrequenzgang](Amplitudenfrequenzgang) | Franz |  | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[ ] dokumentiert</li></ul> |
 | [SNR](SNR) | Franz |  | <ul><li>[ ] vorbereitet</li><li>[ ] gemessen</li><li>[ ] dokumentiert</li></ul> |
-| [Impulsantwort](Impulseresponse) | Michael |  | <ul><li>[ ] vorbereitet</li><li>[ ] gemessen</li><li>[ ] dokumentiert</li></ul> |
+| [Impulsantwort](Impulseresponse) | Michael |  | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[ ] dokumentiert</li></ul> |
