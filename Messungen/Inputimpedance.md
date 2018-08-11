@@ -6,5 +6,7 @@ We measured the internal resistor with the following setup:
 
 <img src="draw-io/messung-eingangswiderstand.png" alt="Messung Eingangswiderstand" width="80%"/>
 
+By measuring the 
+
 
 
