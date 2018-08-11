@@ -9,6 +9,14 @@ The next diagram shows the FFT of the MCLK together with the signal itself. The 
 
 <img src="pic/clock/mclk-p22-fft.png" alt="MCLK P22" width="80%"/>
 
-The next diagrams show the clock 
+The clock buffer does not change the waveform of the clock signal.
+
+<img src="pic/clock/mclk-p30.png" alt="MCLK P30" width="80%"/>
+
+The clock at the MCLK input of the ADAU1701 (Pin 32) is the same as the original clock.
+
+<img src="pic/clock/mclk-p16.png" alt="MCLK P16" width="80%"/>
+
+
 
 
