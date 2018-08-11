@@ -1,3 +1,9 @@
-### Eingangswiderstand
+### Input Impedance
 
-<img src="draw-io/messung-eingangswiderstand.png" alt="Messung Ausgangswisderstand" width="80%"/>
+The [ADAU1701](http://www.analog.com/media/en/technical-documentation/data-sheets/ADAU1701.pdf) has an internal 2 kOhm voltage-to-current resistor which is in series with external resistors. On the freeDSP AiO you can choose between four different external resistors depending on your needs. 
+We measured the internal resistor with the following setup:
+
+<img src="draw-io/messung-eingangswiderstand.png" alt="Messung Eingangswiderstand" width="80%"/>
+
+
+
