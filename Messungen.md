@@ -13,7 +13,7 @@
 ## Messungen
 | Messung | Verantwortlich | Datum | Status |
 |-------------------------------------------------------|----------------|--------|-----------------------------------------------------|
-| [Eingangswiderstand](Inputimpedance) | Franz | 02.08. | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[ ] dokumentiert</li></ul> |
+| [Eingangswiderstand](Inputimpedance) | Franz | 02.08. | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[x] dokumentiert</li></ul> |
 | [Ausgangswiderstand](Ausgangswiderstand) | Michael |  | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[ ] dokumentiert</li></ul> |
 | [Inputjumper](Inputjumper) | Franz | 02.08. | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[ ] dokumentiert</li></ul> |
 | [Clock](Clock) | Franz | 31.07. | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[x] dokumentiert</li></ul> |
