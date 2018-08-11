@@ -5,9 +5,13 @@ We measured the internal resistor with the following setup:
 <img src="draw-io/messung-eingangswiderstand.png" alt="Messung Eingangswiderstand" width="80%"/>
 
 By measuring the voltage across the jumper resistor, knowing its value and a known input voltage, the internal resistor equates to: 
-![F1]
 
-[F1]: http://mathurl.com/ybc2rkr8
+
+![F1](http://mathurl.com/ybc2rkr8.png)
+
+Our measurements showed, that the internal resistor of our ADAU1701 is 2044 Ohms.
+
+
 
 
 
