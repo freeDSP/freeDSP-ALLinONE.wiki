@@ -4,7 +4,8 @@ We measured the internal resistor with the following setup:
 
 <img src="draw-io/messung-eingangswiderstand.png" alt="Messung Eingangswiderstand" width="80%"/>
 
-By measuring the voltage across the jumper resistor, knowing its value and a known input voltage, the internal resistor equates to: $$R_in=$$
+By measuring the voltage across the jumper resistor, knowing its value and a known input voltage, the internal resistor equates to: 
+![F1](http://mathurl.com/ybc2rkr8)
 
 
 
