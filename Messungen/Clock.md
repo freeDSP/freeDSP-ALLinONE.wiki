@@ -3,6 +3,8 @@ In the freeDSP AiO we used an _Abracon_ [ASV-24.576MHZ-E-T](https://www.mouser.d
 
 The oscillator provides a rectangular clock signal, which is transformed by the probe we used. Unfortunately, we could not measure two clock signals at the same time, because the probes were interfering each other.
 
+The first diagram shows that the MCLK signal coming from the Abracon is a rectangular signal with higher frequencies visible. This signal was measured at P16.
+
 <img src="pic/clock/mclk-p22.png" alt="MCLK P22" width="80%"/>
 
 The next diagram shows the FFT of the MCLK together with the signal itself. The first side lobe is at approximately 75MHz (3x MCLK), but it is attenuated by 16dB.
