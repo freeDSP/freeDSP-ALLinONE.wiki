@@ -22,7 +22,7 @@
 | [Klirrfaktor/THD/?](Distortion) | Michael |  | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[ ] dokumentiert</li></ul> |
 | [Amplitudenfrequenzgang](Amplitudenfrequenzgang) | Franz |  | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[ ] dokumentiert</li></ul> |
 | [SNR](SNR) | Franz |  | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[ ] dokumentiert</li></ul> |
-| [Impulsantwort](Impulseresponse) | Michael |  | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[ ] dokumentiert</li></ul> |
+| [Impulsantwort](Impulseresponse) | Michael |  | <ul><li>[x] vorbereitet</li><li>[x] gemessen</li><li>[x] dokumentiert</li></ul> |
 
 
 | Messungen  |  Details | Obacht  |Verbesserungen möglich?   |
