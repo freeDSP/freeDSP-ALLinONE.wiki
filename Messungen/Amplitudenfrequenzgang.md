@@ -1,1 +1,1 @@
-.
+The amplitude frequency response gives an impression of how the system operates at different frequencies and is a good way to characterize a system. We let the ADAU create a sinus signal with a frequency from 10 Hz to 24 kHz and captured the amplitude at the AMP output. As you can see in the figure, the system has a very stable frequency response over the whole hearable spectrum. This is usually wanted when implementing an audio system.
