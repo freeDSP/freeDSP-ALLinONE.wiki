@@ -1,7 +1,4 @@
-Welcome to the freeDSP AiO Wiki!
+Welcome to the freeDSP ALLinONE Wiki!
 
-[Ablaufplan](Ablaufplan)
-
-[Lastenheft](Lastenheft)
 
 [Messungen](Messungen)
