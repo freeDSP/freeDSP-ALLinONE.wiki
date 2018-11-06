@@ -1,5 +1,7 @@
 ## Idle Power consumption
 
+![](/pic/power/idle.png)
+
 | Supply voltage | Idle power consumption |
 | -------------- | ---------------------- |
 | 5V             | 1.1W                   |
