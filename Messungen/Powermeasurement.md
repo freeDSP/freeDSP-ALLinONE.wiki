@@ -1,6 +1,6 @@
 ## Idle Power consumption
 
-![](/pic/power/idle.png)
+![thispicture](/pic/power/idle.png)
 
 | Supply voltage | Idle power consumption |
 | -------------- | ---------------------- |
