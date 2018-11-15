@@ -2,7 +2,7 @@ The [ADAU1701](http://www.analog.com/media/en/technical-documentation/data-sheet
  
 We measured the internal resistor with the following setup:
 
-<img src="draw-io/messung-eingangswiderstand.png" alt="Messung Eingangswiderstand" width="80%"/>
+<img src="pic/inputresistance/inputresistance-measurement.png" alt="Messung Eingangswiderstand" width="80%"/>
 
 By measuring the voltage across the jumper resistor, knowing its value and a known input voltage, the internal resistor equates to: 
 
