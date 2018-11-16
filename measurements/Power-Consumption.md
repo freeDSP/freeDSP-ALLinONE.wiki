@@ -1,6 +1,6 @@
 ## Idle Power consumption
 
-<img width="80%" alt="idle power consupmtion" src="pic/power/power-measurement.png">
+<img width="80%" alt="measurement setup" src="pic/power/power-measurement.png">
 
 <img width="650" alt="idle power consupmtion" src="pic/power/idle.png">
 
