@@ -1,0 +1,3 @@
+# Amplitude Response
+
+Lorem ipsum 
