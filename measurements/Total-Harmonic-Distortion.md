@@ -3,7 +3,7 @@
 
 The total harmonic distortion is a measurement of the harmonic distortion within a signal. It gives an impression of how much a signal is composed of frequencies that are a multiple of its base frequency. 
 
-![f1]:  http://mathurl.com/yd7j6bbo
+![f1]
  
 We created a 1kHz sine wave with SigmaStudio and then measured the output amplitude of the emerging harmonic distortions (multiples of 1kHz). We reached an THD of 0.0903% when setting the level of the sine to 4.55 VRMS and 1.29% at 7.08 VRMS. This is expected as higher power levels lead to a higher distortion ratio.
 
