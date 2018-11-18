@@ -1,4 +1,4 @@
-<img src="pic/outputresistance/outputresistance-measurement.png" alt="Messung Ausgangswisderstand" width="80%"/>
+<img src="pic/outputresistance/outputresistance-measurement.png" alt="Messung Ausgangswiderstand" width="80%"/>
 
 The output resistance of the device under test (DUT) may be determined by measuring the values of the voltage V_out (either RMS or peak-to-peak) across two different load resistances R_L1 and R_L2.
 
