@@ -16,12 +16,12 @@ Thermal distribution at 0.3W output:
 
 Thermal distribution at 3.1W output:
 
-<img src="pic/power/power-3w1.jpg" alt="thermal distribution at 3.1W output" width="80%"/>
+<img src="pic/power/power-3w1.JPG" alt="thermal distribution at 3.1W output" width="80%"/>
 
 After removing the fuse, we only used the output of Speaker 2 A with a 4Ω resistor as load.
 As stated before, it is better to use a higher supply voltage to drive the speakers or in this case the resistor, so we changed the voltage to 20V.
 
-| Input Voltage /V | | Input Power /W | Output Power RMS /W |
+| Input Voltage /V |  Input Power /W | Output Power RMS /W |
 |------------------|------------------|---------------------|
 | 20               | 11.6             | 7.5                 |
 | 20               | 16.9             | 11.6                |
