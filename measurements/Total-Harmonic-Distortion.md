@@ -17,8 +17,9 @@ To classify the quality of the signal, the THD and the SNR are usually used. The
 
 The THD relates the signal power to the distortion power. As there are not only harmonic distortions at the output of a Class-D amplifier, but also mixing products of the harmonic distortion, here the THD+N is measured, too. These relate the signal power to the sum of the power of the harmonic distortions and the noise power.
 
-FORMEL3
-FORMEL4
+![f3]
+
+![f4]
 
 All of these measured values are directly related to each other and can be calculated from a single measurement. As the noise power as well as the power of the harmonic distortions usually is very low, a precise measurement is necessary.
 
@@ -44,11 +45,12 @@ The table points out that noise and distortion increase with rising output power
 A very interesting point is visible in row 5 and 6, where we switched from 12V to 20V. The output power is the same, but all values improved by a great margin at 20V. Again, we recommend using a higher supply voltage.
 Getting closer to full scale, a high distortion of the signal is visible.
 Just a fun fact: The SINAD equals the THD+N, if the signal power is much larger than the noise and distortion power.
-FORMEL5
+
+![f5]
 
 
 [f1]: http://mathurl.com/yd7j6bbo.png
-[f2]:http://mathurl.com/yak7tmgj.png
-[f3]:
-[f4]:
-[f5]:
+[f2]: http://mathurl.com/yak7tmgj.png
+[f3]: http://mathurl.com/yat6clsh.png
+[f4]: http://mathurl.com/ya7wwoxz.png
+[f5]: http://mathurl.com/ybmpuww3.png
