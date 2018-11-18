@@ -42,6 +42,6 @@ After several minutes at 14,7W, the amp had a temperature of 117°C. This is ver
 We then pushed the amplifier to its limits and forced a thermal shutdown, which happened at around 140°C. As you can see, all other components stayed at an acceptable operating temperature.
 After the thermal shutdown, the amplifier quickly recovered, did not take any damage and worked as before. It is not recommended to force this situation on your board, but if it happens, you will have to unplug it from any power supply and then restart it.
 
-Thermal distribution at 16.5W
+Thermal distribution at 16.5W:
 
 <img src="pic/power/power-16w5.JPG" alt="Thermal distribution at 16.5" width="80%"/>
