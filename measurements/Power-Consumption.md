@@ -18,4 +18,5 @@ The idle power consumption increases with rising input voltage, because the effi
 
 We also looked at the thermal characteristics of the PCB in idle mode. The temperature of the ADAU did not change with the input voltage, but the temperature of the two amplification ICs rose, as you can see in the following pictures. The CS8422 (for S/PDIF in) was warm, because it was configured in SigmaStudio, so it was waiting for an input signal.
 Thermal distribution at idle and 5V input voltage:
-<img width="650" alt="thermal distribution at idle and 5V input voltage" src="pic/3V3/idle-thermal-5v.png">
+
+<img width="650" alt="thermal distribution at idle and 5V input voltage" src="pic/3V3/idle-thermal-5v.jpg">
