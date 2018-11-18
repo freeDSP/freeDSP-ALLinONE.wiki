@@ -13,7 +13,7 @@ One of the main purpose of the ALLinONE  is signal processing. The quality of th
 As the amplification of a component reaches the limits of linear range, amplifiers begin to produce distortions. These commonly show up as harmonics at the integer multiples of the base frequency of the signal. The sum of these harmonics hereafter is called the distortion power PDistortion.
 To classify the quality of the signal, the THD and the SNR are usually used. The SNR is the relation from signal power to noise power.
 
-FORMEL2
+![f2]
 
 The THD relates the signal power to the distortion power. As there are not only harmonic distortions at the output of a Class-D amplifier, but also mixing products of the harmonic distortion, here the THD+N is measured, too. These relate the signal power to the sum of the power of the harmonic distortions and the noise power.
 
@@ -47,4 +47,8 @@ Just a fun fact: The SINAD equals the THD+N, if the signal power is much larger 
 FORMEL5
 
 
-[f1]: http://mathurl.com/yd7j6bbo
+[f1]: http://mathurl.com/yd7j6bbo.png
+[f2]:http://mathurl.com/yak7tmgj.png
+[f3]:
+[f4]:
+[f5]:
