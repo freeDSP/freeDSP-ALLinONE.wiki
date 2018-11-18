@@ -3,8 +3,7 @@
 
 The total harmonic distortion is a measurement of the harmonic distortion within a signal. It gives an impression of how much a signal is composed of frequencies that are a multiple of its base frequency. 
 
-FORMEL1
-
+![f1]
 We created a 1kHz sine wave with SigmaStudio and then measured the output amplitude of the emerging harmonic distortions (multiples of 1kHz). We reached an THD of 0.0903% when setting the level of the sine to 4.55 VRMS and 1.29% at 7.08 VRMS. This is expected as higher power levels lead to a higher distortion ratio.
 
 ### Signal, noise and distortion parameters
@@ -27,3 +26,24 @@ Every element in the measurement chain adds noise and distortions. Therefore, th
 The measurement setup contains the generation of a sine-tone at 1kHz. This signal is digitally transmitted from the soundcard [Fireface UCX] to the DUT (ALLinONE ). A 4Ω resistor was used as a load. The output amplifier of the ALLinONE  has a floating ground. Therefore, the average has to be to be removed from the output signal before being measured by the soundcard. For this purpose an audio transmitter (Monacor LTR-110 [Monacor]) is used. After that, the signal is recorded by the soundcard again. It is important to take care, the signal peak value does not override the maximal applicable input voltage value of the soundcard. Finally, the signal processing functions of MATLAB are applied, to calculate the THD, the SINAD and the SNR from the recorded signal.
 
 <img src="pic/thd/thd-measurement.png" alt="Amplitude Frequency Response" width="100%"/>
+
+The results are shown in the following table:
+
+| Supply Voltage/V | Voltage at Resistor/V | THD+N/dB | THD/dB | SNR/dB |
+|------------------|-----------------------|----------|--------|--------|
+| 12               | 3.1                   | -73.3    | -78.7  | 74.8   |
+| 12               | 3.9                   | -74.1    | -81.3  | 75.0   |
+| 12               | 4.7                   | -73.9    | -81.8  | 74.7   |
+| 12               | 6.1                   | -36.8    | -73.8  | 36.8   |
+| 12               | 5.1                   | -35.6    | -63.3  | 35.6   |
+| 20               | 5.1                   | -73.5    | -80.8  | 74.4   |
+| 20               | 6.74                  | 28.0     | -49.9  | 28.1   |
+
+The table points out that noise and distortion increase with rising output power.
+A very interesting point is visible in row 5 and 6, where we switched from 12V to 20V. The output power is the same, but all values improved by a great margin at 20V. Again, we recommend using a higher supply voltage.
+Getting closer to full scale, a high distortion of the signal is visible.
+Just a fun fact: The SINAD equals the THD+N, if the signal power is much larger than the noise and distortion power.
+FORMEL5
+
+
+[f1]: http://mathurl.com/yd7j6bbo
