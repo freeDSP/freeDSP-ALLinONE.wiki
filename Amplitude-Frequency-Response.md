@@ -4,4 +4,5 @@ The amplitude frequency response gives an impression of how the system operates 
 As you can see in the plots below, the amplitude frequency response is precise and does not differ much from the input signal. Keep in mind that an audio transmitter is used and also that the output power is at 6.5W.
 
 <img src="pic/inputresistance/inputresistance-measurement.png" alt="Amplitude Frequency Response at 6.5W="80%"/>
+<img src="pic/outputresistance/outputresistance-measurement.png" alt="Messung Ausgangswisderstand" width="80%"/>
 
