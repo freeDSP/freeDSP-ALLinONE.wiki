@@ -8,6 +8,8 @@ The output power is lower than the input power due to the power consumption of a
 | 12               | 1.8            | 0.3                 |
 | 12               | 5.5            | 3.1                 |
 
+<img src="pic/power/load.png" alt="Thermal distribution at 11.6W" width="80%"/>
+
 In the following thermal images you can see that at first the ADAU is the hottest part, but as soon as you draw more power out of the two amps, they quickly become the hot spots on the board.
 
 Thermal distribution at 0.3W output:
